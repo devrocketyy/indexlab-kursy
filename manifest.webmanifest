@@ -1,0 +1,43 @@
+{
+  "name": "IndexLab Kursy",
+  "short_name": "IL Kursy",
+  "description": "Kursy olimpijskie IndexLab: moduły, fiszki z powtórkami i arkusze próbne.",
+  "lang": "pl",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F1F2F1",
+  "theme_color": "#1B2F5E",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "ikony/ikona-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ikony/ikona-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ikony/ikona-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "ikony/ikona.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

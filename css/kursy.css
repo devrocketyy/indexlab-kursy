@@ -1,0 +1,104 @@
+/* IndexLab Kursy — granatowy akcent, żeby aplikacji nie dało się pomylić z maturalną. Dołączany tylko w buildzie kursy. */
+:root { --accent: #1B2F5E; --accent-shadow: #101D3D; --accent-text: #1B2F5E; --accent-soft: #E4E9F4; --on-accent: #FFFFFF; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --accent: #9DB4E8; --accent-shadow: #7D96D0; --accent-text: #B5C7F0; --accent-soft: #151E33; --on-accent: #0B1120; }
+}
+:root[data-theme="dark"] { --accent: #9DB4E8; --accent-shadow: #7D96D0; --accent-text: #B5C7F0; --accent-soft: #151E33; --on-accent: #0B1120; }
+.wyglad-nowy .subj-icon[data-sid="owopc"], .wyglad-nowy[data-przedmiot="owopc"] .course-pill-icon { background: #0F7A6C; color: #fff; }
+.wyglad-nowy[data-przedmiot="owopc"] { --s-kolor: #0F7A6C; --s-kolor-soft: #DDF1EE; }
+.btn-primary { --b: var(--accent); --bs: var(--accent-shadow); --bc: var(--on-accent); }
+/* Moduły: lista plików PDF */
+button.dzial-row { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+button.dzial-row .dzial-name { display: flex; flex-direction: column; font-weight: 600; }
+button.dzial-row .dzial-name small { font-weight: 400; }
+button.dzial-row svg { width: 20px; height: 20px; flex: none; }
+.core-head .eyebrow { color: #A9BCE8; }
+
+/* ---- Wyraźna odrębność od aplikacji maturalnej: granatowe paski, karty i tło ---- */
+:root { --kurs-navy: #1B2F5E; --kurs-navy-2: #2A4A8C; --kurs-tlo: #EEF2FA; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --kurs-navy: #14254A; --kurs-navy-2: #22407A; --kurs-tlo: #0C1222; } }
+:root[data-theme="dark"] { --kurs-navy: #14254A; --kurs-navy-2: #22407A; --kurs-tlo: #0C1222; }
+body, .loading { background: var(--kurs-tlo); }
+:root { --bg: var(--kurs-tlo); }
+
+/* górny pasek: granat + napis KURSY */
+.topbar { background: var(--kurs-navy) !important; border-bottom: 0 !important; color: #fff; }
+.topbar .subj-btn, .topbar .top-stats, .topbar .top-stats * { color: #fff !important; }
+.topbar .subj-btn::after { content: "KURSY"; margin-left: 4px; padding: 3px 7px; border-radius: 6px; background: #fff; color: var(--kurs-navy); font-size: .66rem; font-weight: 800; letter-spacing: .08em; }
+
+/* dolny pasek: granat, białe ikony */
+.tabbar { background: var(--kurs-navy) !important; border-top: 0 !important; }
+.tabbar a, .tabbar a:not(.active) { color: rgba(255, 255, 255, .62) !important; }
+.tabbar a.active { color: #fff !important; }
+.tabbar a.active::before { background: #fff !important; }
+
+/* duże karty (postęp, nauka) i ekran logowania: granatowy gradient zamiast czerni */
+.core-card, .nauka-hero { background: linear-gradient(145deg, var(--kurs-navy) 0%, var(--kurs-navy-2) 100%) !important; color: #fff !important; }
+.core-card .eyebrow, .nauka-hero .eyebrow { color: #C9D6F2 !important; }
+.nauka-hero .hero-main { background: #fff; color: var(--kurs-navy); }
+.nauka-hero .hero-sec { background: rgba(255, 255, 255, .16); color: #fff; }
+.nauka-hero .core-bar i { background: #fff; }
+.auth { --a-ink: var(--kurs-navy); }
+.auth-hero .auth-logo::after { content: "KURSY OLIMPIJSKIE"; display: block; margin-top: 8px; font-size: .72rem; font-weight: 800; letter-spacing: .14em; color: #C9D6F2; }
+.wkrotce .auth-logo::after, .gate-brand::after { content: "KURSY OLIMPIJSKIE"; display: block; margin-top: 6px; font-size: .72rem; font-weight: 800; letter-spacing: .14em; color: var(--kurs-navy-2); text-align: center; }
+.loading .splash-star, .loading .splash-logo { color: var(--kurs-navy); }
+.loading .splash-bar i { background: var(--kurs-navy); }
+.topbar .course-pill-icon, .wyglad-nowy[data-przedmiot="owopc"] .topbar .course-pill-icon { background: #fff !important; color: var(--kurs-navy) !important; }
+.topbar .subj-btn-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 46vw; }
+.topbar .subj-icon-mini { background: #fff !important; color: #1B2F5E !important; }
+/* czytelność: wszystkie napisy na granatowych kartach jasne (także w trybie ciemnym) */
+.core-card, .core-card *:not(svg):not(path):not(i), .nauka-hero h2, .nauka-hero .eyebrow { color: #FFFFFF !important; }
+.core-card .eyebrow, .nauka-hero .eyebrow, .core-card small, .core-card .muted { color: #D6E0F7 !important; }
+.core-card .core-link svg { color: #fff; }
+.core-bar, .nauka-hero .core-bar { background: rgba(255, 255, 255, .22) !important; }
+.eyebrow { color: var(--accent-text); }
+/* plakietka „Powered by Netlify” (darmowy plan) — ukryta */
+#nl-badge-frame, iframe[title="Powered by Netlify"] { display: none !important; }
+.face-label .rdzen { margin-left: 6px; padding: 2px 7px; border-radius: 6px; background: #F5C542; color: #2A1F00; font-size: .7rem; letter-spacing: .02em; }
+.rdzen-switch { grid-template-columns: 1fr 1fr; margin: 0 0 6px; }
+.rdzen-opis { margin: 0 0 14px; }
+/* Moduły: numerowane kafelki */
+.mod-list { display: grid; gap: 8px; margin-top: 10px; }
+.mod-row { display: grid; grid-template-columns: 44px 1fr 22px; align-items: center; gap: 12px; width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: transform .12s, border-color .12s; }
+a.mod-row { text-decoration: none; }
+.mod-row:hover { border-color: var(--kurs-navy-2); transform: translateY(-1px); }
+.mod-nr { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(145deg, var(--kurs-navy), var(--kurs-navy-2)); color: #fff; font-weight: 800; font-size: 1.05rem; }
+.mod-name { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.mod-name b { font-weight: 700; line-height: 1.25; }
+.mod-name small { color: var(--text-2); font-size: .82rem; }
+.mod-free { align-self: flex-start; margin-top: 3px; padding: 1px 8px; border-radius: 99px; background: #DDF3E4; color: #1D6B3A; font-style: normal; font-size: .72rem; font-weight: 700; }
+.mod-ico svg { width: 20px; height: 20px; color: var(--text-2); }
+.mod-lock .mod-nr { background: var(--surface-2); color: var(--text-2); }
+.mod-lock .mod-name b { color: var(--text-2); }
+/* Ekran logowania: granatowe karty i przycisk zamiast czerni */
+.auth-card { background: linear-gradient(160deg, #24417F, #1B2F5E) !important; border-color: rgb(255 255 255 / .14) !important; box-shadow: 0 24px 50px -20px rgb(6 14 36 / .8) !important; }
+.auth-card small { color: #C9D6F2 !important; }
+.auth-card span { color: rgb(255 255 255 / .85) !important; }
+.auth-submit { background: var(--kurs-navy-2); color: #fff; }
+.auth-tabs button[aria-selected="true"], .auth-alt { color: var(--accent-text); }
+/* Logo (gwiazdka) w granatowym pasku: jasne */
+.topbar .brand-mark, .topbar .subj-btn .brand-mark { color: #fff !important; }
+/* „Czerń” aplikacji maturalnej → bardzo ciemny granat (jasny motyw); w ciemnym motywie bez zmian */
+:root { --text: #13213F; --primary: #1B2F5E; --primary-shadow: #101D3D; --ok: #1B2F5E; --ok-fill: #1B2F5E; --ok-shadow: #101D3D; --warn: #13213F; --bad: #13213F; --flame: #1B2F5E; --heart: #1B2F5E; --text-2: #55607A; }
+/* skrót kursu w pasku: mniejszy, żeby się nie ucinał */
+.topbar .subj-icon-mini .subj-letters { font-size: .6rem !important; letter-spacing: -.03em; }
+/* szeroki ekran: pasek boczny granatowy — najechanie i zakładka aktywna bez jasnego tła */
+@media (min-width: 1100px) {
+  .wyglad-nowy .tabbar a:hover { background: rgba(255, 255, 255, .10) !important; color: #fff !important; }
+  .wyglad-nowy .tabbar a.active { background: rgba(255, 255, 255, .16) !important; color: #fff !important; }
+  .wyglad-nowy .tabbar a.active::before { background: #fff !important; }
+}
+/* ikony kursów: waga (prawa człowieka) i kontur Afryki zamiast liter */
+.wyglad-nowy .subj-icon[data-sid="afryka"], .wyglad-nowy[data-przedmiot="afryka"] .course-pill-icon { background: #A8501E; color: #fff; }
+.wyglad-nowy[data-przedmiot="afryka"] { --s-kolor: #A8501E; --s-kolor-soft: #F6E7DC; }
+.wyglad-nowy .subj-icon[data-sid="ows"], .wyglad-nowy[data-przedmiot="ows"] .course-pill-icon { background: #8E2A4B; color: #fff; }
+.wyglad-nowy[data-przedmiot="ows"] { --s-kolor: #8E2A4B; --s-kolor-soft: #F5E2E8; }
+.wyglad-nowy .subj-icon[data-sid="ekologia"], .wyglad-nowy[data-przedmiot="ekologia"] .course-pill-icon { background: #2F6B3A; color: #fff; }
+.wyglad-nowy[data-przedmiot="ekologia"] { --s-kolor: #2F6B3A; --s-kolor-soft: #E2F0E4; }
+/* granatowy pasek: płomień serii i ikony liczników widoczne (płomień pomarańczowy, nieaktywny półprzezroczysty biały) */
+.topbar .chip-flame svg { color: rgba(255, 255, 255, .45) !important; }
+.topbar .chip-flame.on svg { color: #FF8A3D !important; }
+.topbar .top-stats svg { opacity: 1; }
+/* płomień: nowy wygląd wypełnia ścieżkę kolorem --flame (tu granat) — na pasku nadpisujemy samą ścieżkę */
+.topbar .chip-flame svg path { stroke: rgba(255, 255, 255, .55) !important; fill: none !important; }
+.topbar .chip-flame.on svg path { stroke: #FF8A3D !important; fill: #FF8A3D !important; }
